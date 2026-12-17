@@ -1,0 +1,4 @@
+reference,facility,facility_type,date,start_time,end_time,status
+BK-0001,Seminar Room 2-1,Seminar Room,2024-08-12,09:00,12:00,Confirmed
+BK-0002,Seminar Room 3-4,Seminar Room,2024-08-12,09:00,12:00,Confirmed
+BK-0003,Hall,Hall,2024-08-12,08:00,10:00,Cancelled

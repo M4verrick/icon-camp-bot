@@ -1,0 +1,117 @@
+# Camp content: everything an organiser may want to change without touching code.
+# People, the timetable, venue bookings and contacts are NOT here: they are
+# imported from CSV or Google Sheets (see README).
+
+storyline = """The tides have carried you to the Island of Chronosia, where four clans keep the island's clocks running. \
+For three days you will train, compete and explore together. Choose your path wisely, adventurer."""
+
+food_url = "https://www.smu.edu.sg/campus-life/visiting-smu/food-beverages-listing"
+
+# Subclan names start with their clan's letter (D1, O2, M3, Q4 ...).
+# OC, GM, CH and MC are staff groups and belong to no clan.
+[clans]
+D = "DURIO"
+O = "ORCHIDIUM"
+M = "MERLIOSA"
+Q = "QUILAPIUS"
+
+# Files inside ASSETS_DIR. A missing file gives a polite "not available" reply.
+[assets]
+facilitator_booklet = "Facilitator Handbook.pdf"
+freshmen_booklet = "Freshman Handbook.pdf"
+campus_map = "campus map.jpg"
+fort_siloso_map = "Fort Siloso Map.pdf"
+clan_images = { DURIO = "durio.png", ORCHIDIUM = "orchidium.png", MERLIOSA = "merliosa.png", QUILAPIUS = "quilapius.png" }
+
+# Sentosa guide: the bot turns a shared location into a Google Maps directions link.
+[[destinations]]
+key = "fort_siloso"
+label = "Directions to Fort Siloso"
+query = "Fort Siloso, Sentosa"
+
+[[destinations]]
+key = "madame_tussauds"
+label = "Directions to Madame Tussauds"
+query = "Madame Tussauds, Sentosa"
+
+[[destinations]]
+key = "soss_cis"
+label = "Directions to SOSS/CIS"
+query = "SMU School of Social Sciences & College of Integrative Studies (SOSS/CIS)"
+
+[[clubs]]
+name = "🇸🇬 SMU Roots"
+url = "https://vivace.smu.edu.sg/explore/icon/smu-roots"
+[[clubs]]
+name = "🇵🇭 SMU Barkada"
+url = "https://vivace.smu.edu.sg/explore/icon/smu-barkada"
+[[clubs]]
+name = "🇹🇭 SMU Yim Siam"
+url = "https://vivace.smu.edu.sg/explore/icon/smu-yim-siam"
+[[clubs]]
+name = "🇰🇷 SMU Woori Sayi"
+url = "https://vivace.smu.edu.sg/explore/icon/smu-woori-sayi"
+[[clubs]]
+name = "🇦🇪 SMU Al Khaleej"
+url = "https://vivace.smu.edu.sg/explore/icon/smu-al-khaleej"
+[[clubs]]
+name = "🇫🇷 SMU Francophiles"
+url = "https://vivace.smu.edu.sg/explore/icon/smu-francophiles"
+[[clubs]]
+name = "🇻🇳 SMU Chao Vietnam"
+url = "https://vivace.smu.edu.sg/explore/icon/smu-chao-vietnam"
+[[clubs]]
+name = "🇨🇳 SMU Connect China"
+url = "https://vivace.smu.edu.sg/explore/icon/smu-connect-china"
+[[clubs]]
+name = "🇲🇾 SMU Truly Malaysia"
+url = "https://vivace.smu.edu.sg/explore/icon/smu-truly-malaysia"
+[[clubs]]
+name = "🇰🇭 SMU Apsara Cambodia"
+url = "https://vivace.smu.edu.sg/explore/icon/smu-apsara-cambodia"
+[[clubs]]
+name = "🇲🇲 SMU Myanmar Community"
+url = "https://vivace.smu.edu.sg/explore/icon/smu-myanmar-community"
+[[clubs]]
+name = "🇯🇵 SMU Japanese Cultural Club"
+url = "https://vivace.smu.edu.sg/explore/icon/smu-japanese-cultural-club"
+[[clubs]]
+name = "🇮🇳 SMU Indian Cultural Society"
+url = "https://vivace.smu.edu.sg/explore/icon/smu-indian-cultural-society"
+[[clubs]]
+name = "🇮🇩 SMU Komunitas Indonesia (SMUKI)"
+url = "https://vivace.smu.edu.sg/explore/icon/smu-komunitas-indonesia-smuki"
+
+[[links]]
+name = "Student Perks"
+url = "https://t.me/joinchat/TxqQuSdtT1fWlFFt"
+[[links]]
+name = "SMUSA"
+url = "https://t.me/smusasg"
+[[links]]
+name = "Ask SMU"
+url = "https://t.me/ask_smu"
+[[links]]
+name = "SMU ICON"
+url = "https://t.me/smuicon"
+[[links]]
+name = "SMU SMUX"
+url = "https://t.me/smuxplorationcrew"
+[[links]]
+name = "SMU SSU"
+url = "https://t.me/SMUSportsUnion"
+[[links]]
+name = "SMU SICS"
+url = "https://t.me/smu_sics"
+[[links]]
+name = "SMU ACF"
+url = "https://t.me/smuacf"
+[[links]]
+name = "Sumo Cum Laude"
+url = "https://t.me/sumocumlaude"
+[[links]]
+name = "SMU Success Plus"
+url = "https://t.me/smusuccessplus"
+[[links]]
+name = "SMU New Buffet Clearers"
+url = "https://t.me/+R-PNbWWJqXxhYzU9"

@@ -1,0 +1,9 @@
+student_id,name,telegram_username,role,subclan
+01000001,Olivia Chen,oc_olivia_example,OC,OC
+01000002,Gary Tan,gm_gary_example,Game Master,GM
+01000003,Clara Ho,ch_clara_example,Clan Head,CH
+01000004,Faisal Rahman,faci_faisal_example,Facilitator,D1
+01000005,Mei Lin Koh,faci_meilin_example,Facilitator,O1
+02000001,Fiona Ng,fresh_fiona_example,Freshmen,D1
+02000002,Felix Goh,fresh_felix_example,Freshmen,D1
+02000003,Farah Aziz,fresh_farah_example,Freshmen,O1

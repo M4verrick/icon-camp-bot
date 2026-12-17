@@ -1,0 +1,15 @@
+name: iconbot
+
+services:
+  bot:
+    build: .
+    env_file: .env
+    volumes:
+      - data:/data            # database, heartbeat and backups live here
+    restart: unless-stopped
+    mem_limit: 256m
+    cpus: 0.5
+    # No ports: the bot polls Telegram, nothing connects to it.
+
+volumes:
+  data:

@@ -1,0 +1,13 @@
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+data/
+backups/
+*.session
+*.db
+*.db-wal
+*.db-shm
+service-account*.json
+assets/*
+!assets/README.md
